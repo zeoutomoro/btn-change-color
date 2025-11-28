@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.button{
+    padding: 12px 20px;
+    border-radius: 40px;
+    font-size: 50px;
+    background-color: #ffff;
+}
+
+button:hover{
+    border: none;
+    background-color: #508f48;
+    color: #ffff;
+    cursor: pointer; /* important */
+    transition: 0.5s; /* important */
+}
+
+/* kapag clinick mo yung button */
+button:active {
+  transform: scale(0.96); /* important */
+  background-color: #0a2e05;
+  opacity: 0.8; /* important */
+}
